@@ -1,0 +1,43 @@
+{
+  "checkedAt": "2026-12-03",
+  "google": {
+    "verified": true,
+    "reason": "親がGoogle Maps公開名/NAPを別途確認",
+    "csvName": "むく 四谷店｜炭火牛タン居酒屋 四ツ谷",
+    "weeklyHours": {
+      "日曜日の営業時間": "",
+      "月曜日の営業時間": "11:00-14:30, 17:00-23:00",
+      "火曜日の営業時間": "11:00-14:30, 17:00-23:00",
+      "水曜日の営業時間": "11:00-14:30, 17:00-23:00",
+      "木曜日の営業時間": "11:00-14:30, 17:00-23:00",
+      "金曜日の営業時間": "11:00-14:30, 17:00-23:00",
+      "土曜日の営業時間": "15:00-23:00"
+    },
+    "source": "https://www.google.com/maps?cid=3999006087080359998",
+    "method": "Direct public Google Maps verification",
+    "checkedDate": "2026-12-03",
+    "publicName": "むく 四谷店｜炭火牛タン居酒屋 四ツ谷"
+  },
+  "sources": [
+    "https://www.google.com/maps?cid=3999006087080359998",
+    "https://mubu-muku.co.jp/index.html"
+  ],
+  "photoSource": {
+    "folder": "1j2trnCLfK7M7F2a6xDqzXq0n9RkvhvLu",
+    "hero": {
+      "driveId": "1a8uzm8Pw85JIwRDBqrdSnkFAcTE-UGKX",
+      "title": "640x640_rect_ea6a79277008ced9bfa1c98352f466d8.jpg",
+      "width": 640,
+      "height": 360
+    },
+    "detail": {
+      "driveId": "1adTtInyIlOG04VQLqIDFwAP7fekzV8vu",
+      "title": "640x640_rect_c1a366917c344095151e4e36467fb9f3.jpg",
+      "width": 640,
+      "height": 426
+    }
+  },
+  "omissions": [
+    "公式トップは系列MuBuと併記。四谷1-3/03-5919-2447だけを採用。個室・席数は媒体で差があるため詳細人数を省略。日曜営業の旧公式表記よりGoogle CSVと店舗更新食べログを優先。"
+  ]
+}
